@@ -1,0 +1,625 @@
+﻿market,currency,compound,fill,single_vial_observations,storefronts,min,p25,median,p75,max,median_per_mg,pack_observations,volta_product_url
+CA,CAD,GLP-3 RT,5mg,3,3,63.99,,65,,65.99,13,0,https://voltapeptides.com/product/glp-3-rt-5mg
+CA,CAD,GLP-3 RT,10mg,21,21,47.5,84.99,89.99,103.99,149.99,9,0,https://voltapeptides.com/product/glp-3-rt-10mg
+CA,CAD,GLP-3 RT,15mg,1,1,139.99,,139.99,,139.99,9.33,0,
+CA,CAD,GLP-3 RT,20mg,13,13,80,145,160,180,249.99,8,0,https://voltapeptides.com/product/glp-3-rt-20mg
+CA,CAD,GLP-3 RT,24mg,1,1,199.99,,199.99,,199.99,8.33,0,
+CA,CAD,GLP-3 RT,30mg,11,11,112.5,189.99,220,270,319.99,7.33,0,https://voltapeptides.com/product/glp-3-rt-30mg
+CA,CAD,GLP-3 RT,40mg,7,7,225,259.99,330,415.99,485,8.25,0,
+CA,CAD,GLP-3 RT,50mg,2,2,265.99,,403,,540,8.06,0,
+CA,CAD,GLP-3 RT,60mg,4,4,297.99,299.99,375,450,640,6.25,0,
+CA,CAD,GLP-3 RT,100mg,1,1,749.99,,749.99,,749.99,7.5,0,
+CA,CAD,GLP-3 RT,120mg,1,1,469.69,,469.69,,469.69,3.91,0,
+CA,CAD,MOTS-c,5mg,1,1,39.99,,39.99,,39.99,8,0,
+CA,CAD,MOTS-c,10mg,23,23,37.99,43.99,55,64.99,95,5.5,0,https://voltapeptides.com/product/mots-c-10mg
+CA,CAD,MOTS-c,20mg,5,5,50,74.99,104.99,104.99,110,5.25,0,https://voltapeptides.com/product/mots-c-20mg
+CA,CAD,MOTS-c,30mg,1,1,135,,135,,135,4.5,0,
+CA,CAD,MOTS-c,40mg,15,15,120,129,155,175,204.99,3.88,0,
+CA,CAD,MOTS-c,45mg,1,1,120,,120,,120,2.67,0,
+CA,CAD,MOTS-c,50mg,1,1,189,,189,,189,3.78,0,
+CA,CAD,BPC-157,2mg,1,1,45.99,,45.99,,45.99,23,0,
+CA,CAD,BPC-157,5mg,10,10,30.75,37.99,47.99,50,70,9.6,0,https://voltapeptides.com/product/bpc-157-5mg
+CA,CAD,BPC-157,10mg,25,25,46.99,65,70,80,104.99,7,0,https://voltapeptides.com/product/bpc-157-10mg
+CA,CAD,BPC-157,20mg,7,7,94.99,130,145,174.99,180,7.25,0,
+CA,CAD,BPC-157,40mg,1,1,179.99,,179.99,,179.99,4.5,0,
+CA,CAD,GHK-Cu,2.36mg,1,1,32,,32,,32,13.56,0,
+CA,CAD,GHK-Cu,50mg,19,19,36.95,40,48.99,59,65,0.98,0,https://voltapeptides.com/product/ghk-cu-50mg
+CA,CAD,GHK-Cu,75mg,1,1,66.99,,66.99,,66.99,0.89,0,
+CA,CAD,GHK-Cu,100mg,15,15,55,65,79,92.99,100,0.79,0,https://voltapeptides.com/product/ghk-cu-100mg
+CA,CAD,GHK-Cu,200mg,1,1,134,,134,,134,0.67,0,
+CA,CAD,GHK-Cu,250mg,1,1,19.99,,19.99,,19.99,0.08,0,
+CA,CAD,GHK-Cu,500mg,1,1,34.99,,34.99,,34.99,0.07,0,
+CA,CAD,GHK-Cu,750mg,1,1,58,,58,,58,0.08,0,
+CA,CAD,GHK-Cu,1000mg,1,1,44.99,,44.99,,44.99,0.04,0,
+CA,CAD,GLP-2 TZ,5mg,1,1,59.99,,59.99,,59.99,12,0,
+CA,CAD,GLP-2 TZ,10mg,12,12,30,58.99,64.5,80,99.99,6.45,0,https://voltapeptides.com/product/glp-2-tz-10mg
+CA,CAD,GLP-2 TZ,15mg,4,4,69.99,74.99,82.49,89.99,139.99,5.5,0,
+CA,CAD,GLP-2 TZ,20mg,10,10,78.99,95,114.5,145,169.99,5.73,0,
+CA,CAD,GLP-2 TZ,30mg,9,9,75,99.99,135,140,219.99,4.5,0,https://voltapeptides.com/product/glp-2-tz-30mg
+CA,CAD,GLP-2 TZ,40mg,1,1,165,,165,,165,4.13,0,
+CA,CAD,GLP-2 TZ,60mg,3,3,112.5,,205.19,,270,3.42,0,
+CA,CAD,GLP-2 TZ,65mg,1,1,149.99,,149.99,,149.99,2.31,0,
+CA,CAD,NAD+,100mg,3,3,36.85,,44.99,,69.99,0.45,0,
+CA,CAD,NAD+,300mg,1,1,69.99,,69.99,,69.99,0.23,0,
+CA,CAD,NAD+,500mg,18,18,37,50,60,99.99,119.99,0.12,0,
+CA,CAD,NAD+,550mg,1,1,94.99,,94.99,,94.99,0.17,0,
+CA,CAD,NAD+,600mg,3,3,109.99,,119.99,,139.99,0.2,0,
+CA,CAD,NAD+,1000mg,13,13,80,110,134.5,160,199.99,0.13,0,https://voltapeptides.com/product/nad-plus-1000mg
+CA,CAD,Tesamorelin,5mg,8,8,35,55,63.99,80,99.99,12.8,0,
+CA,CAD,Tesamorelin,10mg,20,20,62.5,89,95,119.99,190,9.5,0,https://voltapeptides.com/product/tesamorelin-10mg
+CA,CAD,Tesamorelin,15mg,2,2,125,,172.5,,219.99,11.5,0,
+CA,CAD,Tesamorelin,20mg,9,9,140,149.99,207.99,220,249.99,10.4,0,https://voltapeptides.com/product/tesamorelin-20mg
+CA,CAD,TB-500,5mg,9,9,40,44.99,54.99,75,85,11,0,https://voltapeptides.com/product/tb-500-5mg
+CA,CAD,TB-500,10mg,21,21,54.99,65,70,99,175,7,0,https://voltapeptides.com/product/tb-500-10mg
+CA,CAD,TB-500,15mg,1,1,139.99,,139.99,,139.99,9.33,0,
+CA,CAD,TB-500,20mg,2,2,194.99,,194.99,,194.99,9.75,0,
+CA,CAD,TB-500,50mg,1,1,429.99,,429.99,,429.99,8.6,0,
+CA,CAD,Epitalon,5mg,2,2,23.58,,54.29,,85,10.86,0,
+CA,CAD,Epitalon,10mg,18,18,30,39.99,47.5,59,70,4.75,0,https://voltapeptides.com/product/epithalon-10mg
+CA,CAD,Epitalon,20mg,2,2,45,,72.5,,99.99,3.63,0,
+CA,CAD,Epitalon,40mg,1,1,139,,139,,139,3.48,0,
+CA,CAD,Epitalon,50mg,10,10,89,100,149.5,180,199.99,2.99,0,https://voltapeptides.com/product/epithalon-50mg
+CA,CAD,Selank,5mg,8,8,25,34.99,36,39.99,45.99,7.2,0,
+CA,CAD,Selank,10mg,19,19,30.75,49.99,54.99,60,77.99,5.5,0,https://voltapeptides.com/product/selank-10mg
+CA,CAD,Selank,11mg,1,1,54.99,,54.99,,54.99,5,0,
+CA,CAD,Selank,12mg,1,1,64.99,,64.99,,64.99,5.42,0,
+CA,CAD,Selank,12.5mg,1,1,90,,90,,90,7.2,0,
+CA,CAD,Selank,20mg,1,1,99.99,,99.99,,99.99,5,0,
+CA,CAD,Selank,50mg,1,1,170,,170,,170,3.4,0,
+CA,CAD,Semax,5mg,7,7,29,34.65,34.99,40,45.99,7,0,
+CA,CAD,Semax,10mg,18,18,33.83,47.99,52.5,69,77.99,5.25,0,https://voltapeptides.com/product/semax-10mg
+CA,CAD,Semax,12.5mg,1,1,90,,90,,90,7.2,0,
+CA,CAD,Semax,20mg,1,1,69.99,,69.99,,69.99,3.5,0,
+CA,CAD,Semax,30mg,2,2,59.99,,74.99,,89.99,2.5,0,
+CA,CAD,Semax,50mg,2,2,53.6,,111.8,,170,2.24,0,
+CA,CAD,SS-31,10mg,13,13,46.5,59.99,64.99,73.99,89.99,6.5,0,https://voltapeptides.com/product/ss-31-10mg
+CA,CAD,SS-31,12.5mg,1,1,67.5,,67.5,,67.5,5.4,0,
+CA,CAD,SS-31,25mg,2,2,95,,117.5,,139.99,4.7,0,
+CA,CAD,SS-31,30mg,1,1,45,,45,,45,1.5,0,
+CA,CAD,SS-31,50mg,11,11,144,150,160,239.99,379.99,3.2,0,
+CA,CAD,SS-31,65mg,1,1,225,,225,,225,3.46,0,
+CA,CAD,SS-31,100mg,1,1,349.99,,349.99,,349.99,3.5,0,
+CA,CAD,Ipamorelin,5mg,9,9,27.68,42,59.99,62.99,80,12,0,https://voltapeptides.com/product/ipamorelin-5mg
+CA,CAD,Ipamorelin,10mg,19,19,53.6,65,70,95,134.99,7,0,https://voltapeptides.com/product/ipamorelin-10mg
+CA,CAD,5-Amino-1MQ,5mg,3,3,35,,38,,64.99,7.6,0,
+CA,CAD,5-Amino-1MQ,10mg,7,7,37.99,49.99,59.99,60,65,6,0,https://voltapeptides.com/product/5-amino-1mq-10mg
+CA,CAD,5-Amino-1MQ,50mg,17,17,66,80,103.99,150,199.99,2.08,0,
+CA,CAD,BPC-157 + GHK-Cu + TB-500,30mg,1,1,94.99,,94.99,,94.99,3.17,0,
+CA,CAD,BPC-157 + GHK-Cu + TB-500,50mg,3,3,67,,100,,105,2,0,
+CA,CAD,BPC-157 + GHK-Cu + TB-500,60mg,1,1,179.99,,179.99,,179.99,3,0,
+CA,CAD,BPC-157 + GHK-Cu + TB-500,70mg,20,20,87.5,100,125,150,199.99,1.79,0,https://voltapeptides.com/product/ghk-cu-bpc-157-tb-500-70mg
+CA,CAD,BPC-157 + GHK-Cu + TB-500,210mg,1,1,219.99,,219.99,,219.99,1.05,0,
+CA,CAD,BPC-157 + GHK-Cu + TB-500,700mg,1,1,699.99,,699.99,,699.99,1,0,
+CA,CAD,BPC-157 + GHK-Cu + KPV + TB-500,40mg,1,1,99.99,,99.99,,99.99,2.5,0,
+CA,CAD,BPC-157 + GHK-Cu + KPV + TB-500,80mg,24,24,95,120,132.49,169.99,219.99,1.66,0,https://voltapeptides.com/product/ghk-cu-kpv-bpc-157-tb-500-80mg
+CA,CAD,BPC-157 + GHK-Cu + KPV + TB-500,240mg,1,1,259.99,,259.99,,259.99,1.08,0,
+CA,CAD,BPC-157 + TB-500,5mg,1,1,64.99,,64.99,,64.99,13,0,
+CA,CAD,BPC-157 + TB-500,10mg,10,10,60,74.99,79.99,85,130,8,0,https://voltapeptides.com/product/bpc-157-tb-500-10mg
+CA,CAD,BPC-157 + TB-500,15mg,1,1,154.99,,154.99,,154.99,10.33,0,
+CA,CAD,BPC-157 + TB-500,18.5mg,1,1,80,,80,,80,4.32,0,
+CA,CAD,BPC-157 + TB-500,20mg,11,11,75,110,129.99,159.99,179.99,6.5,0,
+CA,CAD,BPC-157 + TB-500,50mg,1,1,479.99,,479.99,,479.99,9.6,0,
+CA,CAD,BPC-157 + TB-500,70mg,1,1,299,,299,,299,4.27,0,
+CA,CAD,DSIP,2mg,2,2,40,,43,,45.99,21.5,0,
+CA,CAD,DSIP,5mg,6,6,33.5,44.99,49.99,69.99,79,10,0,
+CA,CAD,DSIP,10mg,10,10,32.8,45,52.5,69,95,5.25,0,https://voltapeptides.com/product/dsip-10mg
+CA,CAD,DSIP,12.5mg,1,1,90,,90,,90,7.2,0,
+CA,CAD,DSIP,15mg,7,7,50,65,92.99,124.99,149.99,6.2,0,
+CA,CAD,KPV,5mg,3,3,29,,30.75,,44.99,6.15,0,
+CA,CAD,KPV,10mg,22,22,49.99,54.99,62.5,70.5,79,6.25,0,https://voltapeptides.com/product/kpv-10mg
+CA,CAD,KPV,35mg,1,1,160,,160,,160,4.57,0,
+CA,CAD,GLP-1 SM,5mg,8,8,40,45.99,51.25,55,135,10.25,0,
+CA,CAD,GLP-1 SM,10mg,8,8,35,75.99,78.49,90,215,7.85,0,https://voltapeptides.com/product/glp-1-sm-10mg
+CA,CAD,GLP-1 SM,20mg,7,7,60,85,104.99,150,160,5.25,0,https://voltapeptides.com/product/glp-1-sm-20mg
+CA,CAD,GLP-1 SM,30mg,1,1,220,,220,,220,7.33,0,
+CA,CAD,Kisspeptin-10,5mg,6,6,30,35,43.49,59.99,64.99,8.7,0,
+CA,CAD,Kisspeptin-10,10mg,15,15,49,55,76.99,92.99,125,7.7,0,https://voltapeptides.com/product/kisspeptin-10-10mg
+CA,CAD,Kisspeptin-10,12.5mg,1,1,85,,85,,85,6.8,0,
+CA,CAD,Kisspeptin-10,50mg,1,1,249,,249,,249,4.98,0,
+CA,CAD,PT-141,10mg,21,21,36.85,47.99,50,64.99,80,5,0,https://voltapeptides.com/product/pt-141-10mg
+CA,CAD,Cagrilintide,5mg,6,6,45,49.99,51.49,72.5,80,10.3,0,https://voltapeptides.com/product/cagrilintide-5mg
+CA,CAD,Cagrilintide,10mg,13,13,79.99,90,100,130,195,10,0,https://voltapeptides.com/product/cagrilintide-10mg
+CA,CAD,Melanotan II,10mg,19,19,25,44.99,45,55,80,4.5,0,https://voltapeptides.com/product/melanotan-ii-10mg
+CA,CAD,AOD-9604,5mg,12,12,25,49.99,55,75,125,11,0,
+CA,CAD,AOD-9604,10mg,6,6,45,85,94.99,104.99,130,9.5,0,https://voltapeptides.com/product/aod-9604-10mg
+CA,CAD,Thymosin Alpha-1,5mg,5,5,31.5,32.5,43.05,59.99,60,8.61,0,
+CA,CAD,Thymosin Alpha-1,10mg,11,11,55,79.99,84.99,89.99,103.99,8.5,0,https://voltapeptides.com/product/thymosin-alpha-1-10mg
+CA,CAD,Thymosin Alpha-1,12.5mg,1,1,110,,110,,110,8.8,0,
+CA,CAD,CJC-1295 no DAC,2mg,1,1,32,,32,,32,16,0,
+CA,CAD,CJC-1295 no DAC,5mg,4,4,35,45,46.08,47.15,63,9.22,0,
+CA,CAD,CJC-1295 no DAC,10mg,10,10,38.99,45,62.49,74.99,150,6.25,0,https://voltapeptides.com/product/cjc-1295-no-dac-10mg
+CA,CAD,CJC-1295 no DAC + Ipamorelin,10mg,11,11,65,72,75,94.99,104.99,7.5,0,https://voltapeptides.com/product/cjc-1295-no-dac-ipamorelin-10mg
+CA,CAD,CJC-1295 no DAC + Ipamorelin,20mg,3,3,109.99,,170,,199,8.5,0,
+CA,CAD,IGF-1 LR3,1mg,12,12,70,75,85,99.99,125,85,0,https://voltapeptides.com/product/igf-1-lr3-1mg
+CA,CAD,IGF-1 LR3,3mg,1,1,142.5,,142.5,,142.5,47.5,0,
+CA,CAD,IGF-1 LR3,5mg,1,1,210,,210,,210,42,0,
+CA,CAD,Pinealon,10mg,9,9,39.99,45,47.99,55,72,4.8,0,https://voltapeptides.com/product/pinealon-10mg
+CA,CAD,Pinealon,20mg,4,4,69.99,69.99,70,70,100,3.5,0,
+CA,CAD,Pinealon,25mg,1,1,79.99,,79.99,,79.99,3.2,0,
+CA,CAD,Sermorelin,2mg,1,1,55,,55,,55,27.5,0,
+CA,CAD,Sermorelin,5mg,8,8,40,52.99,54.49,65,95,10.9,0,https://voltapeptides.com/product/sermorelin-5mg
+CA,CAD,Sermorelin,10mg,5,5,60.3,65,74.99,110,149.99,7.5,0,https://voltapeptides.com/product/sermorelin-10mg
+CA,CAD,Glutathione,600mg,2,2,50,,55,,60,0.09,0,
+CA,CAD,Glutathione,1500mg,11,11,53.99,70,85,104.99,149.99,0.06,0,https://voltapeptides.com/product/glutathione-1500mg
+CA,CAD,HCG,10000IU,2,2,65,,137.5,,210,,0,
+CA,CAD,HCG,10IU,1,1,109.99,,109.99,,109.99,,0,https://voltapeptides.com/product/hcg-10000iu
+CA,CAD,HCG,4IU,1,1,87.5,,87.5,,87.5,,0,
+CA,CAD,HCG,5000IU,8,8,34.99,54.99,77.5,80,100,,0,
+CA,CAD,HCG,5IU,1,1,79.99,,79.99,,79.99,,0,https://voltapeptides.com/product/hcg-5000iu
+CA,CAD,CJC-1295 + Ipamorelin,5mg,1,1,80,,80,,80,16,0,
+CA,CAD,CJC-1295 + Ipamorelin,6mg,1,1,69.99,,69.99,,69.99,11.67,0,
+CA,CAD,CJC-1295 + Ipamorelin,10mg,8,8,45,80.99,90.99,94.99,120,9.1,0,
+CA,CAD,CJC-1295 + Ipamorelin,20mg,2,2,149.99,,152.49,,154.99,7.62,0,
+CA,CAD,AHK-Cu,50mg,2,2,35,,42,,48.99,0.84,0,
+CA,CAD,AHK-Cu,100mg,8,8,50,65,82.49,94.99,110,0.82,0,https://voltapeptides.com/product/ahk-cu-100mg
+CA,CAD,AHK-Cu,200mg,1,1,134,,134,,134,0.67,0,
+CA,CAD,CJC-1295 with DAC,2mg,2,2,20,,40,,60,20,0,
+CA,CAD,CJC-1295 with DAC,5mg,7,7,45,55,63,85.99,100,12.6,0,
+CA,CAD,CJC-1295 with DAC,10mg,1,1,95,,95,,95,9.5,0,
+CA,CAD,SNAP-8,10mg,8,8,39.99,45,47.5,55,65,4.75,0,https://voltapeptides.com/product/snap-8-10mg
+CA,CAD,SNAP-8,100mg,1,1,149,,149,,149,1.49,0,
+CA,CAD,SNAP-8,200mg,1,1,117.25,,117.25,,117.25,0.59,0,
+CA,CAD,CJC-1295,2mg,1,1,34.99,,34.99,,34.99,17.5,0,
+CA,CAD,CJC-1295,5mg,2,2,45,,57.5,,69.99,11.5,0,https://voltapeptides.com/product/cjc-1295-dac-5mg
+CA,CAD,CJC-1295,10mg,6,6,38.99,39.99,67.65,79,185,6.77,0,
+CA,CAD,Somatropin,5mg,1,1,49,,49,,49,9.8,0,
+CA,CAD,Somatropin,10mg,1,1,99.99,,99.99,,99.99,10,0,
+CA,CAD,Somatropin,100IU,1,1,250,,250,,250,,0,
+CA,CAD,Somatropin,10IU,2,2,35,,35,,35,,1,
+CA,CAD,Somatropin,24IU,1,1,50,,50,,50,,0,https://voltapeptides.com/product/hgh-24iu
+CA,CAD,Somatropin,36IU,2,2,75,,130,,185,,0,
+CA,CAD,ARA-290,10mg,5,5,45,55,74.99,80,89,7.5,0,https://voltapeptides.com/product/ara-290-10mg
+CA,CAD,ARA-290,16mg,1,1,120,,120,,120,7.5,0,
+CA,CAD,ARA-290,20mg,1,1,99.99,,99.99,,99.99,5,0,
+CA,CAD,Cartalax,20mg,7,7,39.99,55,64.99,95,100,3.25,0,
+CA,CAD,Cerebrolysin,30mg,2,2,45,,57.5,,69.99,1.92,0,
+CA,CAD,Cerebrolysin,60mg,5,5,44,75,99,135,139.99,1.65,1,https://voltapeptides.com/product/cerebrolysin-60mg
+CA,CAD,GHRP-2,5mg,4,4,24.6,39.99,39.99,39.99,60,8,0,https://voltapeptides.com/product/ghrp-2-5mg
+CA,CAD,GHRP-2,10mg,3,3,33.5,,49.99,,50,5,0,https://voltapeptides.com/product/ghrp-2-10mg
+CA,CAD,GHRP-6,5mg,3,3,24.6,,39.99,,39.99,8,0,https://voltapeptides.com/product/ghrp-6-5mg
+CA,CAD,GHRP-6,10mg,4,4,30.15,42,46,50,59.99,4.6,0,https://voltapeptides.com/product/ghrp-6-10mg
+CA,CAD,Hexarelin,5mg,6,6,30.75,49.99,59.99,95,99.99,12,0,https://voltapeptides.com/product/hexarelin-acetate-5mg
+CA,CAD,Hexarelin,10mg,1,1,56.95,,56.95,,56.95,5.7,0,
+CA,CAD,Ipamorelin + Tesamorelin,3mg,1,1,65,,65,,65,21.67,0,
+CA,CAD,Ipamorelin + Tesamorelin,5mg,1,1,55,,55,,55,11,0,
+CA,CAD,Ipamorelin + Tesamorelin,10mg,1,1,73.7,,73.7,,73.7,7.37,0,https://voltapeptides.com/product/tesamorelin-ipamorelin-10mg
+CA,CAD,Ipamorelin + Tesamorelin,13mg,1,1,149.99,,149.99,,149.99,11.54,0,
+CA,CAD,Ipamorelin + Tesamorelin,18mg,2,2,169.99,,184.99,,199.99,10.28,0,
+CA,CAD,Ipamorelin + Tesamorelin,20mg,1,1,140,,140,,140,7,0,https://voltapeptides.com/product/tesamorelin-ipamorelin-20mg
+CA,CAD,Oxytocin,2mg,2,2,49.99,,49.99,,49.99,25,0,
+CA,CAD,Oxytocin,5mg,2,2,55,,69,,82.99,13.8,0,
+CA,CAD,Oxytocin,10mg,2,2,33.5,,91.25,,149,9.13,0,https://voltapeptides.com/product/oxytocin-acetate-10mg
+CA,CAD,Oxytocin,14.5mg,1,1,99.99,,99.99,,99.99,6.9,0,
+CA,CAD,SLU-PP-332,5mg,6,6,90,95,120,149.99,176.5,24,0,https://voltapeptides.com/product/slu-pp-332-5mg
+CA,CAD,SLU-PP-332,10mg,1,1,129,,129,,129,12.9,0,
+CA,CAD,LL-37,2mg,1,1,64.99,,64.99,,64.99,32.49,0,
+CA,CAD,LL-37,5mg,5,5,30,84.99,110,114.99,119.99,22,0,https://voltapeptides.com/product/ll-37-5mg
+CA,CAD,Melanotan I,5mg,2,2,39.99,,45,,50,9,0,
+CA,CAD,Melanotan I,10mg,4,4,55,59.99,59.99,59.99,59.99,6,0,https://voltapeptides.com/product/melanotan-1-10mg
+CA,CAD,Thymalin,10mg,5,5,47.99,52,59.99,59.99,69.99,6,0,https://voltapeptides.com/product/thymalin-10mg
+CA,CAD,Thymalin,20mg,1,1,51.25,,51.25,,51.25,2.56,0,
+CA,CAD,Adamax,5mg,1,1,79.99,,79.99,,79.99,16,0,
+CA,CAD,Adamax,10mg,3,3,60,,80,,120,8,0,https://voltapeptides.com/product/adamax-10mg
+CA,CAD,Adamax,14mg,1,1,199,,199,,199,14.21,0,
+CA,CAD,VIP,5mg,2,2,69.99,,69.99,,69.99,14,0,
+CA,CAD,VIP,10mg,3,3,65,,69.99,,120,7,0,https://voltapeptides.com/product/vip-10mg
+CA,CAD,HGH Fragment 176-191,2mg,1,1,34.99,,34.99,,34.99,17.5,0,
+CA,CAD,HGH Fragment 176-191,5mg,2,2,49.99,,62.49,,74.99,12.5,0,https://voltapeptides.com/product/hgh-fragment-176-191-5mg
+CA,CAD,HGH Fragment 176-191,10mg,1,1,53.6,,53.6,,53.6,5.36,0,
+CA,CAD,HMG,75IU,4,4,40,48,51.5,55,89.99,,0,
+CA,CAD,N-Acetyl Semax Amidate,12mg,1,1,49.99,,49.99,,49.99,4.17,0,
+CA,CAD,N-Acetyl Semax Amidate,30mg,2,2,67.99,,86.99,,105.99,2.9,0,
+CA,CAD,N-Acetyl Semax Amidate,55mg,1,1,199.99,,199.99,,199.99,3.64,0,
+CA,CAD,Cagrilintide + GLP-1 SM,5mg,1,1,69.99,,69.99,,69.99,14,0,
+CA,CAD,Cagrilintide + GLP-1 SM,10mg,2,2,99.99,,117.5,,135,11.75,0,
+CA,CAD,L-Carnitine,600mg,2,2,50,,60,,70,0.1,0,
+CA,CAD,L-Carnitine,2000mg,1,1,180,,180,,180,0.09,0,
+CA,CAD,N-Acetyl Selank Amidate,10mg,1,1,45.99,,45.99,,45.99,4.6,0,
+CA,CAD,N-Acetyl Selank Amidate,30mg,1,1,99.99,,99.99,,99.99,3.33,0,
+CA,CAD,N-Acetyl Selank Amidate,55mg,1,1,249.99,,249.99,,249.99,4.55,0,
+CA,CAD,Selank + Semax,12mg,1,1,64.99,,64.99,,64.99,5.42,0,
+CA,CAD,Selank + Semax,20mg,2,2,99,,99.5,,99.99,4.97,0,https://voltapeptides.com/product/selank-semax-20mg
+CA,CAD,Testagen,20mg,3,3,64.99,,100,,110,5,0,
+CA,CAD,Vilon,20mg,3,3,59.99,,79.99,,100,4,0,
+CA,CAD,AICAR,50mg,2,2,36.85,,53.43,,70,1.07,0,
+CA,CAD,Bronchogen,20mg,2,2,69.99,,85,,100,4.25,0,
+CA,CAD,Chonluten,20mg,1,1,100,,100,,100,5,0,
+CA,CAD,Chonluten,30mg,1,1,149.99,,149.99,,149.99,5,0,
+CA,CAD,Cortagen,20mg,2,2,69.99,,85,,100,4.25,0,https://voltapeptides.com/product/cortagen-20mg
+CA,CAD,Follistatin,1mg,2,2,35,,85,,135,85,0,
+CA,CAD,FOXO4-DRI,2mg,1,1,133,,133,,133,66.5,0,
+CA,CAD,FOXO4-DRI,10mg,1,1,249.99,,249.99,,249.99,25,0,https://voltapeptides.com/product/foxo4-dri-10mg
+CA,CAD,GHK,50mg,1,1,56.99,,56.99,,56.99,1.14,0,
+CA,CAD,GHK,200mg,1,1,100.5,,100.5,,100.5,0.5,0,
+CA,CAD,GHK-Cu + Tripeptide-1,55mg,1,1,24.99,,24.99,,24.99,0.45,0,
+CA,CAD,GHK-Cu + Tripeptide-1,120mg,1,1,49.99,,49.99,,49.99,0.42,0,
+CA,CAD,Humanin,10mg,2,2,99,,114.5,,129.99,11.45,0,https://voltapeptides.com/product/humanin-10mg
+CA,CAD,IGF-1 DES,1mg,2,2,90,,95,,99.99,95,0,
+CA,CAD,Livagen,20mg,2,2,69.99,,85,,100,4.25,0,
+CA,CAD,Matrixyl,10mg,1,1,42.5,,42.5,,42.5,4.25,0,
+CA,CAD,Matrixyl,200mg,1,1,134,,134,,134,0.67,0,
+CA,CAD,Mazdutide,10mg,2,2,89.99,,90,,90,9,0,https://voltapeptides.com/product/mazdutide-10mg
+CA,CAD,P-21,10mg,2,2,129.99,,189.99,,249.99,19,0,
+CA,CAD,PE 22-28,10mg,2,2,69.99,,85,,100,8.5,0,https://voltapeptides.com/product/pe-22-28-10mg
+CA,CAD,PNC-27,10mg,1,1,129.99,,129.99,,129.99,13,0,
+CA,CAD,PNC-27,30mg,1,1,199,,199,,199,6.63,0,
+CA,CAD,Prostamax,20mg,2,2,69.99,,85,,100,4.25,0,
+CA,CAD,Thymulin,20mg,2,2,64.99,,82.5,,100,4.13,0,
+CA,CAD,ACE-031,1mg,1,1,55,,55,,55,55,0,https://voltapeptides.com/product/ace-031-1mg
+CA,CAD,Adipotide,10mg,1,1,60.3,,60.3,,60.3,6.03,0,
+CA,CAD,AHK-Cu + GHK-Cu,100mg,1,1,79.99,,79.99,,79.99,0.8,0,
+CA,CAD,BPC-157 + KPV + TB-500,50mg,1,1,369.99,,369.99,,369.99,7.4,0,
+CA,CAD,BPC-157 + MGF + TB-500,18.5mg,1,1,520.92,,520.92,,520.92,28.16,0,
+CA,CAD,Cardiogen,20mg,1,1,100,,100,,100,5,0,https://voltapeptides.com/product/cardiogen-20mg
+CA,CAD,CJC-1295 + GHRP-2,10mg,1,1,60.3,,60.3,,60.3,6.03,0,
+CA,CAD,CJC-1295 + GHRP-6,10mg,1,1,60.3,,60.3,,60.3,6.03,0,
+CA,CAD,CJC-1295 + Ipamorelin + Sermorelin,25mg,1,1,279.99,,279.99,,279.99,11.2,0,
+CA,CAD,CJC-1295 + Tesamorelin,10mg,1,1,80.4,,80.4,,80.4,8.04,0,
+CA,CAD,CJC-1295 no DAC + CJC-1295 with DAC,5mg,1,1,45,,45,,45,9,0,
+CA,CAD,Crystagen,20mg,1,1,100,,100,,100,5,0,
+CA,CAD,Decapeptide-12,200mg,1,1,160.8,,160.8,,160.8,0.8,0,
+CA,CAD,Dihexa,10mg,1,1,119.99,,119.99,,119.99,12,0,https://voltapeptides.com/product/dihexa-10mg
+CA,CAD,DSIP + Epitalon + Selank,85mg,1,1,354.99,,354.99,,354.99,4.18,0,
+CA,CAD,Eloralintide,12mg,1,1,144.99,,144.99,,144.99,12.08,0,
+CA,CAD,Enclomiphene,12.5mg,1,1,120,,120,,120,9.6,0,
+CA,CAD,FSH + HMG,75IU,1,1,44.99,,44.99,,44.99,,0,
+CA,CAD,GHK + Tripeptide-1,200mg,1,1,127.3,,127.3,,127.3,0.64,0,
+CA,CAD,Gonadorelin,10mg,1,1,60.3,,60.3,,60.3,6.03,0,
+CA,CAD,Ipamorelin + Sermorelin,10mg,1,1,67,,67,,67,6.7,0,
+CA,CAD,Leuphasyl,200mg,1,1,140.7,,140.7,,140.7,0.7,0,
+CA,CAD,MOTS-c + NAD+ + Tesamorelin,1060mg,1,1,524.99,,524.99,,524.99,0.5,0,
+CA,CAD,N-Acetyl Semax Amidate + Selank,25mg,1,1,149.99,,149.99,,149.99,6,0,
+CA,CAD,Nonapeptide-1,200mg,1,1,143.85,,143.85,,143.85,0.72,0,
+CA,CAD,Ovagen,20mg,1,1,100,,100,,100,5,0,
+CA,CAD,Pal-AHK,200mg,1,1,120.6,,120.6,,120.6,0.6,0,
+CA,CAD,Palmitoyl Tetrapeptide-7,200mg,1,1,123.3,,123.3,,123.3,0.62,0,
+CA,CAD,PEG-MGF,2mg,1,1,120,,120,,120,60,0,https://voltapeptides.com/product/peg-mgf-2mg
+CA,CAD,Pinealon + Selank + Semax,60mg,1,1,199.99,,199.99,,199.99,3.33,0,
+CA,CAD,Survodutide,10mg,1,1,139,,139,,139,13.9,0,https://voltapeptides.com/product/survodutide-10mg
+CA,CAD,Syn-AKE,200mg,1,1,143.85,,143.85,,143.85,0.72,0,
+CA,CAD,Syn-Coll,200mg,1,1,140.7,,140.7,,140.7,0.7,0,
+CA,CAD,Thymogen,20mg,1,1,100,,100,,100,5,0,
+CA,CAD,Tripeptide-29,200mg,1,1,134,,134,,134,0.67,0,
+CA,CAD,Vesilut,20mg,1,1,100,,100,,100,5,0,
+CA,CAD,Vesugen,20mg,1,1,100,,100,,100,5,0,https://voltapeptides.com/product/vesugen-20mg
+US,USD,GLP-3 RT,5mg,6,6,36,39.99,62.5,100,139.99,12.5,1,https://voltapeptides.com/product/glp-3-rt-5mg
+US,USD,GLP-3 RT,10mg,18,18,50,62,84,125,199.97,8.4,2,https://voltapeptides.com/product/glp-3-rt-10mg
+US,USD,GLP-3 RT,15mg,3,3,76,,89.99,,250,6,1,
+US,USD,GLP-3 RT,20mg,11,11,88,104.99,114.99,210,259.99,5.75,2,https://voltapeptides.com/product/glp-3-rt-20mg
+US,USD,GLP-3 RT,30mg,11,11,129,144.99,168,280,399.99,5.6,2,https://voltapeptides.com/product/glp-3-rt-30mg
+US,USD,GLP-3 RT,40mg,7,7,115,165,192,295,357,4.8,1,
+US,USD,GLP-3 RT,50mg,5,5,199.99,228,288,330,410,5.76,1,
+US,USD,GLP-3 RT,60mg,6,6,229.99,240,257,329,450,4.28,1,
+US,USD,GLP-3 RT,65mg,1,1,385,,385,,385,5.92,0,
+US,USD,GLP-3 RT,100mg,1,1,550,,550,,550,5.5,0,
+US,USD,BPC-157,500mcg,1,1,85,,85,,85,170,0,
+US,USD,BPC-157,5mg,24,24,21.99,30,36.75,49.99,70.35,7.35,1,https://voltapeptides.com/product/bpc-157-5mg
+US,USD,BPC-157,10mg,34,34,25,44.99,56,79.99,140.59,5.6,2,https://voltapeptides.com/product/bpc-157-10mg
+US,USD,BPC-157,15mg,1,1,85,,85,,85,5.67,0,
+US,USD,BPC-157,20mg,4,4,59,80,95,110,120,4.75,1,
+US,USD,BPC-157,40mg,1,1,195,,195,,195,4.88,0,
+US,USD,GHK-Cu,45mg,1,1,33,,33,,33,0.73,0,
+US,USD,GHK-Cu,50mg,28,28,21,29.99,37.5,58,84.97,0.75,1,https://voltapeptides.com/product/ghk-cu-50mg
+US,USD,GHK-Cu,100mg,32,32,32.5,45,50,65,119.99,0.5,1,https://voltapeptides.com/product/ghk-cu-100mg
+US,USD,GHK-Cu,120mg,1,1,60,,60,,60,0.5,0,
+US,USD,GHK-Cu,200mg,2,2,186,,191.5,,197,0.96,0,
+US,USD,GHK-Cu,1000mg,1,1,55,,55,,55,0.06,0,
+US,USD,MOTS-c,5mg,2,2,49.99,,54.99,,59.99,11,0,
+US,USD,MOTS-c,10mg,35,35,20.31,43,54,69.99,116,5.4,1,https://voltapeptides.com/product/mots-c-10mg
+US,USD,MOTS-c,20mg,5,5,65,77,79.99,110,199.99,4,0,https://voltapeptides.com/product/mots-c-20mg
+US,USD,MOTS-c,40mg,19,19,45.5,99.99,125.99,190,349.99,3.15,1,
+US,USD,MOTS-c,50mg,1,1,189.99,,189.99,,189.99,3.8,0,
+US,USD,NAD+,1mg,1,1,104,,104,,104,104,0,
+US,USD,NAD+,100mg,6,6,40,44.99,46.5,57,59.99,0.47,0,
+US,USD,NAD+,250mg,5,5,44,89,101,103,125,0.4,0,
+US,USD,NAD+,500mg,30,30,35,54,66.5,100,249.97,0.13,0,
+US,USD,NAD+,750mg,2,2,276,,284,,292,0.38,0,
+US,USD,NAD+,1000mg,17,17,60,85,105.99,125,279.99,0.11,0,https://voltapeptides.com/product/nad-plus-1000mg
+US,USD,NAD+,500IU,1,1,58.99,,58.99,,58.99,,0,
+US,USD,Tesamorelin,2mg,4,4,24.99,29,29.5,30,39.99,14.75,0,
+US,USD,Tesamorelin,5mg,19,19,34,43,50,65,79.99,10,0,
+US,USD,Tesamorelin,10mg,29,29,54.95,70,77.49,85,135,7.75,1,https://voltapeptides.com/product/tesamorelin-10mg
+US,USD,Tesamorelin,20mg,9,9,104.95,124.99,140,149.99,199.99,7,0,https://voltapeptides.com/product/tesamorelin-20mg
+US,USD,BPC-157 + TB-500,4mg,1,1,39.02,,39.02,,39.02,9.76,0,
+US,USD,BPC-157 + TB-500,5mg,2,2,55,,55,,55,11,0,
+US,USD,BPC-157 + TB-500,10mg,24,24,39.99,65,85.41,99.99,145,8.54,1,https://voltapeptides.com/product/bpc-157-tb-500-10mg
+US,USD,BPC-157 + TB-500,15mg,2,2,59.99,,92.5,,125,6.17,0,
+US,USD,BPC-157 + TB-500,20mg,19,19,45,85,99.99,150,200,5,1,
+US,USD,BPC-157 + TB-500,30mg,3,3,79.99,,195,,305,6.5,0,
+US,USD,Ipamorelin,2mg,3,3,23.07,,25,,29.99,12.5,0,
+US,USD,Ipamorelin,5mg,20,20,19.97,32,41,49.97,59.99,8.2,0,https://voltapeptides.com/product/ipamorelin-5mg
+US,USD,Ipamorelin,10mg,26,26,31.25,44,53,65,90,5.3,1,https://voltapeptides.com/product/ipamorelin-10mg
+US,USD,Ipamorelin,20mg,1,1,95,,95,,95,4.75,0,
+US,USD,TB-500,2mg,1,1,19.77,,19.77,,19.77,9.89,0,
+US,USD,TB-500,5mg,23,23,24.99,39,54,64.99,78,10.8,0,https://voltapeptides.com/product/tb-500-5mg
+US,USD,TB-500,10mg,25,25,39.99,53,65,90,164.97,6.5,1,https://voltapeptides.com/product/tb-500-10mg
+US,USD,DSIP,2mg,1,1,34.99,,34.99,,34.99,17.5,0,
+US,USD,DSIP,4mg,1,1,35,,35,,35,8.75,0,
+US,USD,DSIP,5mg,22,22,23.49,29.99,39.5,45,60,7.9,1,
+US,USD,DSIP,10mg,13,13,34.95,44,54.99,79.99,100,5.5,1,https://voltapeptides.com/product/dsip-10mg
+US,USD,DSIP,15mg,2,2,59,,62,,65,4.13,0,
+US,USD,Epitalon,10mg,22,22,25.49,33,39.99,50,79.99,4,1,https://voltapeptides.com/product/epithalon-10mg
+US,USD,Epitalon,20mg,1,1,94.97,,94.97,,94.97,4.75,0,
+US,USD,Epitalon,25mg,3,3,90,,94,,109,3.76,0,
+US,USD,Epitalon,50mg,13,13,45,79.99,98,129.99,179.99,1.96,1,https://voltapeptides.com/product/epithalon-50mg
+US,USD,GLP-2 TZ,5mg,3,3,28.8,,60,,61.33,12,1,
+US,USD,GLP-2 TZ,10mg,11,11,37,54.99,62,100,122.66,6.2,2,https://voltapeptides.com/product/glp-2-tz-10mg
+US,USD,GLP-2 TZ,15mg,3,3,56,,64.99,,150,4.33,1,
+US,USD,GLP-2 TZ,20mg,6,6,72,79.99,105,149,200,5.25,1,
+US,USD,GLP-2 TZ,30mg,4,4,104,114.99,133.5,152,275,4.45,2,https://voltapeptides.com/product/glp-2-tz-30mg
+US,USD,GLP-2 TZ,40mg,3,3,132,,144.99,,174,3.62,2,
+US,USD,GLP-2 TZ,50mg,2,2,174.99,,194,,213,3.88,2,
+US,USD,GLP-2 TZ,60mg,5,5,196,199.99,199.99,240,650.59,3.33,1,
+US,USD,GLP-2 TZ,65mg,1,1,249.99,,249.99,,249.99,3.85,0,
+US,USD,GLP-2 TZ,100mg,1,1,300,,300,,300,3,1,
+US,USD,Selank,2mg,1,1,30,,30,,30,15,0,
+US,USD,Selank,5mg,10,10,24.99,29,33,46.99,60,6.6,0,
+US,USD,Selank,10mg,24,24,24.99,39,47,59,94,4.7,1,https://voltapeptides.com/product/selank-10mg
+US,USD,Selank,11mg,2,2,32.99,,36.49,,39.99,3.32,0,
+US,USD,Selank,30mg,1,1,89,,89,,89,2.97,1,
+US,USD,KPV,4mg,3,3,38,,39,,40,9.75,0,
+US,USD,KPV,5mg,3,3,27.47,,35,,51.99,7,0,
+US,USD,KPV,10mg,29,29,31.25,39.99,50,68.85,139.98,5,1,https://voltapeptides.com/product/kpv-10mg
+US,USD,KPV,20mg,1,1,59.99,,59.99,,59.99,3,0,
+US,USD,KPV,30mg,1,1,49.95,,49.95,,49.95,1.67,0,
+US,USD,5-Amino-1MQ,5mg,5,5,29,34.99,45,63,79.99,9,0,
+US,USD,5-Amino-1MQ,10mg,12,12,25,39.99,42.5,52,79.99,4.25,0,https://voltapeptides.com/product/5-amino-1mq-10mg
+US,USD,5-Amino-1MQ,20mg,1,1,60,,60,,60,3,0,
+US,USD,5-Amino-1MQ,25mg,1,1,99.99,,99.99,,99.99,4,0,
+US,USD,5-Amino-1MQ,40mg,1,1,36,,36,,36,0.9,1,
+US,USD,5-Amino-1MQ,50mg,16,16,47.25,68,79.5,95,249.99,1.59,1,
+US,USD,Semax,5mg,5,5,19.99,22,35,39.99,45,7,0,
+US,USD,Semax,10mg,21,21,24.99,33,44.99,60,79.99,4.5,1,https://voltapeptides.com/product/semax-10mg
+US,USD,Semax,11mg,2,2,29.99,,36.49,,42.99,3.32,0,
+US,USD,Semax,15mg,1,1,70,,70,,70,4.67,0,
+US,USD,Semax,25mg,3,3,53,,58,,60,2.32,0,
+US,USD,Semax,30mg,3,3,49.5,,54,,75,1.8,1,
+US,USD,Thymosin Alpha-1,5mg,11,11,33.99,49.99,59.99,79.99,90,12,0,
+US,USD,Thymosin Alpha-1,10mg,23,23,39.99,59.95,79.99,119.99,149,8,2,https://voltapeptides.com/product/thymosin-alpha-1-10mg
+US,USD,Thymosin Alpha-1,20mg,1,1,119.48,,119.48,,119.48,5.97,0,
+US,USD,Kisspeptin-10,5mg,9,9,19.08,32,39.99,50,59.99,8,1,
+US,USD,Kisspeptin-10,10mg,25,25,31.5,45,59.99,68,120,6,0,https://voltapeptides.com/product/kisspeptin-10-10mg
+US,USD,Sermorelin,2mg,5,5,27.6,28.57,29,30,34.99,14.5,0,
+US,USD,Sermorelin,5mg,12,12,32.42,39.99,45,48,95,9,1,https://voltapeptides.com/product/sermorelin-5mg
+US,USD,Sermorelin,10mg,16,16,37.5,59,71,79.99,130,7.1,0,https://voltapeptides.com/product/sermorelin-10mg
+US,USD,Sermorelin,15mg,1,1,100,,100,,100,6.67,0,
+US,USD,AOD-9604,2mg,7,7,25,30.22,38,39.99,55,19,0,
+US,USD,AOD-9604,5mg,21,21,26.39,41,49.99,59.99,90,10,1,
+US,USD,AOD-9604,6mg,1,1,45,,45,,45,7.5,0,
+US,USD,AOD-9604,10mg,4,4,50.4,80,85,89.99,150,8.5,0,https://voltapeptides.com/product/aod-9604-10mg
+US,USD,BPC-157 + GHK-Cu + KPV + TB-500,10mg,1,1,109,,109,,109,10.9,0,
+US,USD,BPC-157 + GHK-Cu + KPV + TB-500,80mg,32,32,65,98,124,159.99,400,1.55,1,https://voltapeptides.com/product/ghk-cu-kpv-bpc-157-tb-500-80mg
+US,USD,BPC-157 + GHK-Cu + TB-500,10mg,3,3,75,,75,,145,7.5,0,
+US,USD,BPC-157 + GHK-Cu + TB-500,30mg,1,1,119.99,,119.99,,119.99,4,0,
+US,USD,BPC-157 + GHK-Cu + TB-500,50mg,4,4,85,88,91.6,95.2,135,1.83,0,
+US,USD,BPC-157 + GHK-Cu + TB-500,70mg,23,23,59.95,80,105,169.99,259.97,1.5,1,https://voltapeptides.com/product/ghk-cu-bpc-157-tb-500-70mg
+US,USD,BPC-157 + GHK-Cu + TB-500,87.14mg,1,1,79,,79,,79,0.91,0,
+US,USD,BPC-157 + GHK-Cu + TB-500,110mg,1,1,120,,120,,120,1.09,0,
+US,USD,PT-141,5mg,1,1,47.97,,47.97,,47.97,9.59,0,
+US,USD,PT-141,10mg,32,32,25,34.99,41.5,49,90,4.15,1,https://voltapeptides.com/product/pt-141-10mg
+US,USD,IGF-1 LR3,100mcg,3,3,24.99,,27,,28,270,0,
+US,USD,IGF-1 LR3,1mg,28,28,44.99,69.7,79,89.99,230,79,1,https://voltapeptides.com/product/igf-1-lr3-1mg
+US,USD,IGF-1 LR3,5mg,1,1,170,,170,,170,34,0,
+US,USD,Melanotan II,5mg,1,1,35,,35,,35,7,0,
+US,USD,Melanotan II,10mg,30,30,19,31.5,38.99,45,55,3.9,2,https://voltapeptides.com/product/melanotan-ii-10mg
+US,USD,SS-31,10mg,16,16,39.99,58,64.99,69,85,6.5,1,https://voltapeptides.com/product/ss-31-10mg
+US,USD,SS-31,15mg,1,1,35,,35,,35,2.33,0,
+US,USD,SS-31,30mg,2,2,90,,120,,149.99,4,0,
+US,USD,SS-31,50mg,10,10,79,139.99,172.49,230,325,3.45,1,
+US,USD,SS-31,100mg,1,1,189.99,,189.99,,189.99,1.9,0,
+US,USD,Cagrilintide,5mg,14,14,49,55,65,89.99,170,13,1,https://voltapeptides.com/product/cagrilintide-5mg
+US,USD,Cagrilintide,10mg,14,14,71.99,89.99,95,102,155,9.5,1,https://voltapeptides.com/product/cagrilintide-10mg
+US,USD,CJC-1295 no DAC + Ipamorelin,4mg,1,1,32.42,,32.42,,32.42,8.11,0,
+US,USD,CJC-1295 no DAC + Ipamorelin,5mg,6,6,50,52,58.5,75,80,11.7,0,
+US,USD,CJC-1295 no DAC + Ipamorelin,10mg,15,15,39.99,70,81,99.97,125,8.1,1,https://voltapeptides.com/product/cjc-1295-no-dac-ipamorelin-10mg
+US,USD,CJC-1295 no DAC + Ipamorelin,15mg,2,2,65.99,,75,,84,5,0,
+US,USD,CJC-1295 no DAC + Ipamorelin,20mg,1,1,118,,118,,118,5.9,1,
+US,USD,CJC-1295 no DAC + Ipamorelin,30mg,1,1,94.99,,94.99,,94.99,3.17,0,
+US,USD,CJC-1295 no DAC,2mg,5,5,15,25,32.42,33.99,39.6,16.21,0,
+US,USD,CJC-1295 no DAC,5mg,14,14,24.49,35.99,40.5,46,74.99,8.1,1,
+US,USD,CJC-1295 no DAC,10mg,6,6,44.95,55,64,70,78,6.4,2,https://voltapeptides.com/product/cjc-1295-no-dac-10mg
+US,USD,Glutathione,1.5mg,2,2,59.99,,62.5,,65,41.67,0,
+US,USD,Glutathione,500mg,2,2,25,,27.49,,29.99,0.05,0,
+US,USD,Glutathione,600mg,6,6,29.99,46.17,55,75,99.99,0.09,1,
+US,USD,Glutathione,1000mg,1,1,40,,40,,40,0.04,0,
+US,USD,Glutathione,1500mg,13,13,40,51.95,67.58,75,105,0.05,1,https://voltapeptides.com/product/glutathione-1500mg
+US,USD,Oxytocin,2mg,2,2,34.99,,39.5,,44,19.75,0,
+US,USD,Oxytocin,5mg,9,9,20,34.99,35,39.99,60,7,0,
+US,USD,Oxytocin,10mg,11,11,32,45,54.99,60,70,5.5,0,https://voltapeptides.com/product/oxytocin-acetate-10mg
+US,USD,GHRP-2,5mg,12,12,20,25.27,29.99,31,35,6,0,https://voltapeptides.com/product/ghrp-2-5mg
+US,USD,GHRP-2,10mg,9,9,29,39,39.99,42.5,50,4,1,https://voltapeptides.com/product/ghrp-2-10mg
+US,USD,GHRP-6,2mg,1,1,24.99,,24.99,,24.99,12.5,0,
+US,USD,GHRP-6,5mg,13,13,15,25.27,29.99,31,37,6,0,https://voltapeptides.com/product/ghrp-6-5mg
+US,USD,GHRP-6,10mg,7,7,28,39,39.99,41,50,4,1,https://voltapeptides.com/product/ghrp-6-10mg
+US,USD,ARA-290,2mg,1,1,23.62,,23.62,,23.62,11.81,0,
+US,USD,ARA-290,10mg,8,8,31.5,48,50,59.99,63.75,5,1,https://voltapeptides.com/product/ara-290-10mg
+US,USD,ARA-290,15mg,1,1,95,,95,,95,6.33,0,
+US,USD,ARA-290,16mg,8,8,48,61,82.5,87,92,5.16,0,
+US,USD,ARA-290,20mg,1,1,70,,70,,70,3.5,0,
+US,USD,ARA-290,50mg,1,1,175,,175,,175,3.5,0,
+US,USD,Melanotan I,10mg,19,19,19,35,44,50,55.97,4.4,1,https://voltapeptides.com/product/melanotan-1-10mg
+US,USD,GLP-1 SM,2mg,1,1,50,,50,,50,25,0,
+US,USD,GLP-1 SM,5mg,4,4,36,45,55,65,84.12,11,2,
+US,USD,GLP-1 SM,10mg,8,8,35,49,62.5,69,130,6.25,2,https://voltapeptides.com/product/glp-1-sm-10mg
+US,USD,GLP-1 SM,15mg,1,1,88,,88,,88,5.87,1,
+US,USD,GLP-1 SM,20mg,3,3,112,,120,,124,6,2,https://voltapeptides.com/product/glp-1-sm-20mg
+US,USD,GLP-1 SM,30mg,1,1,167,,167,,167,5.57,2,
+US,USD,GLP-1 SM,35mg,1,1,300,,300,,300,8.57,0,
+US,USD,VIP,3mg,1,1,60,,60,,60,20,0,
+US,USD,VIP,5mg,3,3,42.48,,48,,74.97,9.6,0,
+US,USD,VIP,6mg,4,4,64,69,70,71,95,11.67,0,
+US,USD,VIP,10mg,10,10,49.95,58,75,79.99,465,7.5,0,https://voltapeptides.com/product/vip-10mg
+US,USD,VIP,12mg,1,1,95.35,,95.35,,95.35,7.95,0,
+US,USD,CJC-1295,2mg,3,3,25,,27.47,,29.99,13.74,0,
+US,USD,CJC-1295,5mg,10,10,37,41.99,52,60,89.99,10.4,1,https://voltapeptides.com/product/cjc-1295-dac-5mg
+US,USD,CJC-1295,10mg,3,3,47,,75,,95,7.5,0,
+US,USD,Pinealon,10mg,5,5,31.25,34.99,50,59.98,69.99,5,0,https://voltapeptides.com/product/pinealon-10mg
+US,USD,Pinealon,20mg,11,11,47.5,68,69,75,80,3.45,1,
+US,USD,SNAP-8,10mg,12,12,22.52,34.99,36,39.99,45,3.6,2,https://voltapeptides.com/product/snap-8-10mg
+US,USD,SNAP-8,200mg,4,4,126,166,169,172,176,0.85,0,
+US,USD,CJC-1295 + Ipamorelin,5mg,2,2,55.99,,62.88,,69.77,12.58,0,
+US,USD,CJC-1295 + Ipamorelin,10mg,10,10,40,59,79,81,90,7.9,1,
+US,USD,CJC-1295 + Ipamorelin,20mg,2,2,129.99,,140,,150,7,0,
+US,USD,Ipamorelin + Tesamorelin,3mg,2,2,99.95,,119.98,,140,39.99,0,
+US,USD,Ipamorelin + Tesamorelin,5mg,1,1,100,,100,,100,20,0,
+US,USD,Ipamorelin + Tesamorelin,8mg,5,5,90,90,101,105,115,12.63,0,
+US,USD,Ipamorelin + Tesamorelin,10mg,1,1,89.99,,89.99,,89.99,9,1,https://voltapeptides.com/product/tesamorelin-ipamorelin-10mg
+US,USD,Ipamorelin + Tesamorelin,12mg,1,1,145,,145,,145,12.08,0,
+US,USD,Ipamorelin + Tesamorelin,13mg,2,2,58.49,,73.25,,88,5.63,0,
+US,USD,Ipamorelin + Tesamorelin,15mg,2,2,73,,126.5,,180,8.43,0,
+US,USD,LL-37,5mg,12,12,35,65,80,86,94.97,16,1,https://voltapeptides.com/product/ll-37-5mg
+US,USD,LL-37,10mg,2,2,78,,79,,80,7.9,0,
+US,USD,SLU-PP-332,250mcg,1,1,65,,65,,65,260,0,
+US,USD,SLU-PP-332,500mcg,2,2,75,,100,,124.99,200,0,
+US,USD,SLU-PP-332,1mg,1,1,85,,85,,85,85,0,
+US,USD,SLU-PP-332,5mg,7,7,49.99,50,59.5,95,159.99,11.9,1,https://voltapeptides.com/product/slu-pp-332-5mg
+US,USD,SLU-PP-332,10mg,3,3,75,,79,,95,7.9,0,
+US,USD,Cartalax,10mg,1,1,58,,58,,58,5.8,1,
+US,USD,Cartalax,20mg,11,11,43,54.99,55,69.97,88,2.75,0,
+US,USD,Cartalax,25mg,1,1,44,,44,,44,1.76,0,
+US,USD,CJC-1295 with DAC,2mg,1,1,20,,20,,20,10,0,
+US,USD,CJC-1295 with DAC,5mg,10,10,39.99,49.99,61,65.99,75,12.2,1,
+US,USD,CJC-1295 with DAC,10mg,2,2,67,,72.5,,77.99,7.25,0,
+US,USD,PEG-MGF,2mg,5,5,30,37.92,49.99,49.99,66.32,25,0,https://voltapeptides.com/product/peg-mgf-2mg
+US,USD,PEG-MGF,5mg,6,6,63,71,83,94.97,100.28,16.6,0,
+US,USD,PEG-MGF,10mg,1,1,178.84,,178.84,,178.84,17.88,0,
+US,USD,FOXO4-DRI,5mg,1,1,69.99,,69.99,,69.99,14,0,
+US,USD,FOXO4-DRI,10mg,9,9,119,220,235,274.97,284.99,23.5,0,https://voltapeptides.com/product/foxo4-dri-10mg
+US,USD,FOXO4-DRI,15mg,1,1,107,,107,,107,7.13,0,
+US,USD,Hexarelin,2mg,1,1,26.37,,26.37,,26.37,13.19,0,
+US,USD,Hexarelin,3mg,1,1,55,,55,,55,18.33,0,
+US,USD,Hexarelin,5mg,8,8,34.99,41,46,49,69,9.2,1,https://voltapeptides.com/product/hexarelin-acetate-5mg
+US,USD,Hexarelin,10mg,1,1,59.99,,59.99,,59.99,6,0,
+US,USD,Vesugen,20mg,11,11,45,60,61.78,75,84.97,3.09,0,https://voltapeptides.com/product/vesugen-20mg
+US,USD,HGH Fragment 176-191,2mg,1,1,35.17,,35.17,,35.17,17.59,0,
+US,USD,HGH Fragment 176-191,5mg,8,8,42.32,44,46.5,59.99,95,9.3,0,https://voltapeptides.com/product/hgh-fragment-176-191-5mg
+US,USD,HGH Fragment 176-191,10mg,1,1,155,,155,,155,15.5,0,
+US,USD,Adamax,5mg,1,1,50,,50,,50,10,0,
+US,USD,Adamax,10mg,8,8,55,69.99,75.47,85,108,7.55,1,https://voltapeptides.com/product/adamax-10mg
+US,USD,Cardiogen,20mg,9,9,37,54.99,60,69.97,75,3,1,https://voltapeptides.com/product/cardiogen-20mg
+US,USD,HCG,10000IU,2,2,59.99,,114.12,,168.24,,1,
+US,USD,HCG,2000IU,1,1,73.12,,73.12,,73.12,,0,
+US,USD,HCG,5000IU,5,5,40,49.99,55.19,95,117.11,,0,
+US,USD,HCG,5IU,1,1,45,,45,,45,,0,https://voltapeptides.com/product/hcg-5000iu
+US,USD,PE 22-28,8mg,3,3,54,,55,,55,6.88,0,
+US,USD,PE 22-28,10mg,6,6,30,34,47.5,55,59.99,4.75,0,https://voltapeptides.com/product/pe-22-28-10mg
+US,USD,Selank + Semax,10mg,3,3,60,,67,,145,6.7,0,
+US,USD,Selank + Semax,15mg,1,1,54.99,,54.99,,54.99,3.67,0,
+US,USD,Selank + Semax,20mg,4,4,68,88,89,90,95,4.45,1,https://voltapeptides.com/product/selank-semax-20mg
+US,USD,Selank + Semax,50mg,1,1,129.99,,129.99,,129.99,2.6,0,
+US,USD,Vilon,20mg,9,9,40,60,61,74,80,3.05,0,
+US,USD,AHK-Cu,50mg,1,1,29.99,,29.99,,29.99,0.6,0,
+US,USD,AHK-Cu,100mg,4,4,37.5,45.99,51.49,56.99,95,0.51,1,https://voltapeptides.com/product/ahk-cu-100mg
+US,USD,AHK-Cu,200mg,3,3,184,,192,,203,0.96,0,
+US,USD,Livagen,20mg,8,8,50,60,67.5,73,79.97,3.38,1,
+US,USD,Prostamax,20mg,8,8,54.99,55,61.5,65,80,3.08,1,
+US,USD,Testagen,20mg,8,8,45,55,59,63,80,2.95,1,
+US,USD,Thymalin,10mg,3,3,36,,45.9,,65,4.59,1,https://voltapeptides.com/product/thymalin-10mg
+US,USD,Thymalin,20mg,2,2,39.99,,75,,110,3.75,0,
+US,USD,Thymalin,25mg,3,3,114,,138,,138,5.52,0,
+US,USD,Adipotide,2mg,1,1,34.99,,34.99,,34.99,17.5,0,
+US,USD,Adipotide,5mg,1,1,69.99,,69.99,,69.99,14,0,https://voltapeptides.com/product/adipotide-5mg
+US,USD,Adipotide,10mg,5,5,75,77,78,78,79.99,7.8,0,
+US,USD,AICAR,50mg,7,7,45,55,56,65.02,69.99,1.12,0,
+US,USD,Chonluten,20mg,7,7,45,54.99,55,62,69.97,2.75,0,
+US,USD,Cortagen,20mg,7,7,50,55,59,69.97,80,2.95,0,https://voltapeptides.com/product/cortagen-20mg
+US,USD,Gonadorelin,2mg,1,1,79.99,,79.99,,79.99,39.99,0,
+US,USD,Gonadorelin,5mg,1,1,31,,31,,31,6.2,0,https://voltapeptides.com/product/gonadorelin-acetate-5mg
+US,USD,Gonadorelin,10mg,5,5,39,78,79,80,90,7.9,1,
+US,USD,MGF,2mg,2,2,26.99,,28.6,,30.22,14.3,0,
+US,USD,MGF,5mg,5,5,50,59,59.99,60,79,12,0,
+US,USD,Ovagen,20mg,7,7,54.99,62,62,75,79.97,3.1,0,
+US,USD,Pancragen,20mg,7,7,54.99,61.78,63,80,94.97,3.15,0,
+US,USD,PNC-27,5mg,4,4,54.99,138,138,138,142,27.6,1,
+US,USD,PNC-27,10mg,2,2,149.99,,214.98,,279.97,21.5,0,
+US,USD,PNC-27,30mg,1,1,249.99,,249.99,,249.99,8.33,0,
+US,USD,Bronchogen,10mg,1,1,58,,58,,58,5.8,0,
+US,USD,Bronchogen,20mg,5,5,50,64,68,69.97,75,3.4,1,
+US,USD,Eloralintide,10mg,6,6,60,100,110,150,178,11,0,https://voltapeptides.com/product/eloralintide-10mg
+US,USD,GHK,10mg,1,1,43.16,,43.16,,43.16,4.32,0,
+US,USD,GHK,50mg,3,3,49,,51,,51,1.02,0,
+US,USD,GHK,200mg,2,2,176,,184.5,,193,0.92,0,
+US,USD,Ipamorelin + Sermorelin,10mg,4,4,80,81,84,87,120.93,8.4,0,
+US,USD,Ipamorelin + Sermorelin,20mg,1,1,241.86,,241.86,,241.86,12.09,0,
+US,USD,Mazdutide,5mg,2,2,54.99,,102.49,,149.99,20.5,0,
+US,USD,Mazdutide,6mg,1,1,115.97,,115.97,,115.97,19.33,0,
+US,USD,Mazdutide,10mg,1,1,249.99,,249.99,,249.99,25,1,https://voltapeptides.com/product/mazdutide-10mg
+US,USD,Mazdutide,12mg,1,1,208.96,,208.96,,208.96,17.41,0,
+US,USD,P-21,5mg,2,2,110,,113,,116,22.6,0,https://voltapeptides.com/product/p21-5mg
+US,USD,P-21,10mg,3,3,89.99,,110,,119,11,1,
+US,USD,Syn-AKE,200mg,5,5,85,176,210,212,229.46,1.05,0,
+US,USD,Argireline,200mg,4,4,99,202,206,210,226,1.03,0,
+US,USD,CJC-1295 + GHRP-2,10mg,4,4,79.99,83,83.5,84,84,8.35,0,
+US,USD,CJC-1295 no DAC + GHRP-2,10mg,4,4,54.97,73,78,83,84,7.8,0,
+US,USD,CJC-1295 no DAC + GHRP-6,10mg,4,4,54.97,75,79,83,86,7.9,0,
+US,USD,CJC-1295 no DAC + Ipamorelin + Tesamorelin,12mg,4,4,109,115,116,117,120,9.67,0,
+US,USD,Follistatin,1mg,4,4,110,138,149.5,161,162,149.5,0,
+US,USD,GHK-Cu + KPV,60mg,1,1,88,,88,,88,1.47,0,
+US,USD,GHK-Cu + KPV,70mg,3,3,59.99,,64.95,,85,0.93,0,
+US,USD,Humanin,10mg,4,4,85,140,141.5,143,147,14.15,1,https://voltapeptides.com/product/humanin-10mg
+US,USD,Matrixyl,200mg,4,4,104,171,177.5,184,190,0.89,0,
+US,USD,Survodutide,5mg,1,1,54.99,,54.99,,54.99,11,0,
+US,USD,Survodutide,6mg,1,1,90,,90,,90,15,0,
+US,USD,Survodutide,10mg,2,2,95,,122.5,,149.99,12.25,1,https://voltapeptides.com/product/survodutide-10mg
+US,USD,ACE-031,1mg,3,3,161,,163,,173,163,0,https://voltapeptides.com/product/ace-031-1mg
+US,USD,B7-33,6mg,3,3,60,,62,,64,10.33,0,
+US,USD,BPC-157 + Cartalax + TB-500,24mg,1,1,106,,106,,106,4.42,0,
+US,USD,BPC-157 + Cartalax + TB-500,30mg,2,2,138,,208.99,,279.97,6.97,0,
+US,USD,Cagrilintide + GLP-1 SM,5mg,1,1,110,,110,,110,22,0,
+US,USD,Cagrilintide + GLP-1 SM,10mg,1,1,105,,105,,105,10.5,1,
+US,USD,Cagrilintide + GLP-1 SM,14mg,1,1,145,,145,,145,10.36,0,
+US,USD,Cerebrolysin,60mg,3,3,49,,49,,49.99,0.82,1,https://voltapeptides.com/product/cerebrolysin-60mg
+US,USD,CJC-1295 + GHRP-6,10mg,3,3,69,,83,,86,8.3,0,
+US,USD,CJC-1295 + HGH Fragment 176-191 + Ipamorelin,12mg,3,3,73,,87,,92,7.25,0,
+US,USD,CJC-1295 no DAC + GHRP-2 + Ipamorelin,9mg,3,3,80,,81,,87,9,0,
+US,USD,CJC-1295 no DAC + Hexarelin,10mg,3,3,87,,93,,103.28,9.3,0,
+US,USD,CJC-1295 no DAC + HGH Fragment 176-191 + Ipamorelin,12mg,3,3,73,,87,,92,7.25,0,
+US,USD,Crystagen,20mg,3,3,54.99,,65,,75,3.25,0,
+US,USD,Decapeptide-12,200mg,3,3,221,,226,,240,1.13,0,
+US,USD,GHK + Tripeptide-1,200mg,3,3,156,,157,,165,0.79,0,
+US,USD,GHRP-2 + GHRP-6 + Sermorelin,9mg,3,3,85,,88,,91,9.78,0,
+US,USD,GHRP-6 + Sermorelin,10mg,3,3,88,,93,,97.81,9.3,0,
+US,USD,Leuphasyl,200mg,3,3,176,,212,,215,1.06,0,
+US,USD,N-Acetyl Semax Amidate,10mg,1,1,44,,44,,44,4.4,0,
+US,USD,N-Acetyl Semax Amidate,20mg,1,1,64.97,,64.97,,64.97,3.25,0,
+US,USD,N-Acetyl Semax Amidate,30mg,1,1,65,,65,,65,2.17,0,
+US,USD,Nonapeptide-1,200mg,3,3,212,,214,,219,1.07,0,
+US,USD,Pal-AHK,200mg,3,3,176,,180,,184,0.9,0,
+US,USD,PTD-DBM,5mg,3,3,82,,86,,89,17.2,0,
+US,USD,Syn-Coll,200mg,3,3,176,,212,,217,1.06,0,
+US,USD,Thymagen,20mg,3,3,41,,74,,78,3.7,0,
+US,USD,Thymagen + Thymogen,20mg,3,3,45,,77.22,,79.97,3.86,0,
+US,USD,Thymulin,5mg,1,1,45,,45,,45,9,0,
+US,USD,Thymulin,10mg,2,2,64.97,,64.99,,65,6.5,0,
+US,USD,Thyrotropin (TRH),25mg,3,3,73,,93,,109,3.72,0,
+US,USD,Tripeptide-29,200mg,3,3,176,,184,,189,0.92,0,
+US,USD,Vesilut,20mg,3,3,60,,64,,84.97,3.2,1,
+US,USD,Vialox,200mg,3,3,176,,202,,210,1.01,0,
+US,USD,5-Amino-1MQ + MOTS-c + NAD+,120mg,2,2,74.95,,99.48,,124,0.83,0,
+US,USD,Dihexa,10mg,2,2,85,,95,,104.99,9.5,0,https://voltapeptides.com/product/dihexa-10mg
+US,USD,GHRP-2 + Sermorelin,10mg,2,2,88,,90.5,,93,9.05,0,
+US,USD,HMG,75IU,2,2,39.99,,44.99,,49.99,,0,
+US,USD,IGF-1 DES,1mg,2,2,74.99,,92.46,,109.93,92.46,0,
+US,USD,L-Carnitine,200mg,1,1,24.99,,24.99,,24.99,0.12,0,
+US,USD,L-Carnitine,600mg,1,1,24.99,,24.99,,24.99,0.04,0,
+US,USD,N-Acetyl Selank Amidate,10mg,1,1,44,,44,,44,4.4,0,
+US,USD,N-Acetyl Selank Amidate,20mg,1,1,134.97,,134.97,,134.97,6.75,0,
+US,USD,Palmitoyl Tetrapeptide-7,200mg,2,2,184,,190.5,,197,0.95,0,
+US,USD,Somatropin,100IU,1,1,449.99,,449.99,,449.99,,0,
+US,USD,Somatropin,10IU,1,1,54.99,,54.99,,54.99,,0,
+US,USD,Thymogen,20mg,2,2,69.99,,75,,80,3.75,0,
+US,USD,BAM15,50mg,1,1,95,,95,,95,1.9,0,
+US,USD,BAM15 + SLU-PP-332,50.25mg,1,1,120,,120,,120,2.39,0,
+US,USD,BPC-157 + GHK-Cu,60mg,1,1,72.57,,72.57,,72.57,1.21,0,
+US,USD,BPC-157 + KPV + TB-500,45mg,1,1,249.99,,249.99,,249.99,5.56,0,
+US,USD,Cagrilintide + GLP-3 RT,15mg,1,1,135,,135,,135,9,0,
+US,USD,Cagrilintide + GLP-2 TZ,11mg,1,1,105,,105,,105,9.55,0,
+US,USD,CJC-1295 + GHRP-2 + Ipamorelin,6mg,1,1,82.1,,82.1,,82.1,13.68,0,
+US,USD,Epitalon + Thymalin,150mg,1,1,462.44,,462.44,,462.44,3.08,0,
+US,USD,GHK + Matrixyl,200mg,1,1,99,,99,,99,0.5,0,
+US,USD,ISRIB,500mg,1,1,61.78,,61.78,,61.78,0.12,0,
+US,USD,Methylene Blue,300mg,1,1,20,,20,,20,0.07,0,
+US,USD,N-Acetyl Selank Amidate + N-Acetyl Semax Amidate,60mg,1,1,157.94,,157.94,,157.94,2.63,0,
+US,USD,GLP-3 RT + GLP-2 TZ,25mg,1,1,185,,185,,185,7.4,0,
+US,USD,Tesofensine,500mcg,1,1,188.88,,188.88,,188.88,377.76,0,
+US,USD,Thymosin Alpha-1 + Thymulin,16.4mg,1,1,107,,107,,107,6.52,0,
